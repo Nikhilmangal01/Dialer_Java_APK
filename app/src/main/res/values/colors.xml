@@ -1,0 +1,8 @@
+<resources>
+    <color name="bg_main">#0F172A</color>         <!-- dark navy -->
+    <color name="btn_bg">#1E293B</color>          <!-- button background -->
+    <color name="accent">#22C55E</color>          <!-- green call button -->
+    <color name="text_primary">#E2E8F0</color>    <!-- white text -->
+    <color name="text_secondary">#94A3B8</color>  <!-- light gray -->
+    <color name="footer_color">#A78BFA</color>
+</resources>
